@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        .form{
+            border: 1px solid pink;
+            background: linear-gradient( to top right , rgb(128, 8, 8),rgb(216, 18, 18),rgb(235, 64, 64));
+            margin: 10px;
+            padding: 10px;
+            border-radius: 12px;
+            color: azure;
+        }
+        .button{
+            border: none;
+            border-radius: 5px;
+            padding: 8px;
+            margin: auto;
+            background-color: rgb(127, 28, 44);
+            color: azure;
+        }
+        .button:hover{
+            background-color: pink;
+            color: black;
+        }
+        input,option,textarea{
+            border: none;
+            border-radius: 10px;
+            background-color: rgb(246, 235, 237);
+            font-family: 'Courier New', Courier, monospace;
+            padding: 10px;
+        }
+        option{
+            color: rgb(139, 19, 19);
+        }
+        select{
+            background-color: rgb(239, 202, 225);
+            border-radius: 10px;
+            padding: 10px;
+        }
+        input::placeholder{
+            color: rgba(165, 42, 42, 0.66);
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form action="form.html" class="form">
+        <fieldset class="form">
+            <legend>client</legend>
+            <table>
+                <tr>
+                    <td><label for="civilite">civilite</label></td>
+                    <td>
+                        <input type="radio" id="mademosile" name="ci" value="mademosile">
+                        <label for="mademosile">mademosile</label>
+                        <input type="radio" id="madame" name="ci" value="madame">
+                        <label for="madame">madame</label>
+                        <input type="radio" id="monsieur" name="ci" value="monsieur">
+                        <label for="monsieur">monsieur</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="name">nom/prenom</label></td>
+                    <td><input type="text" id="name" name="name"  placeholder="entrer ton nom et prenom"></td>
+                </tr>
+                <tr>
+                    <td><label for="adress">adress</label></td>
+                    <td>
+                        <textarea name="adress" rows="5" cols="40" placeholder="entrer ton adress"></textarea>
+                        </td>
+                </tr>
+                <tr>
+                    <td><label for="local">no postal/local</label></td>
+                    <td><input type="text" name="local" id="local"></td>
+                </tr>
+                <tr>
+                    <td><label for="pay">pay</label></td>
+                    <td><select id="pay" name="pay">
+                    <option value="maroc">maroc</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td>plateform</td>
+                    <td><input type="checkbox"  id="window" name="window" value="window">
+                        <label for="window">window</label>
+                        <input type="checkbox" id="mac" name="mac" value="mac">
+                        <label for="mac">mac</label>
+                        <input type="checkbox"  id="unix" name="mac" value="mac">
+                        <label for="mac">CSS</label></td>
+                </tr>
+                <tr>
+                    <td><label for="app">application</label></td>
+                    <td><select id="app" name="app">
+                    <option value="boureautique">boureautique</option>
+                    <option value="SGBD">SGBD</option>
+                    <option value="DAO">DAO</option>
+                    <option value="internet">internet</option>
+                    <option value="statistiques">statistiques</option>
+                    </select></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+        <div style="display: flex;
+        justify-content: center;
+        align-items: center;
+            gap: 10px;">
+            <button class="button" type="submit">soumettre formulure</button>
+            <button class="button" type="submit">effacer</button>
+        </div>
+</body>
+</html>
