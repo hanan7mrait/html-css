@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Inscription d’un stagiaire</title>
+    <style type="text/css" media="all">
+    #bor{
+      border:1px solid;
+      border-radius:10px;
+      height:5px;
+      background-color:darkblue;
+      width: 520px;
+      margin: auto;
+    }
+    .all{
+      border:1px solid;
+      border-radius:10px;
+      padding:10px;
+      box-shadow:1px 4px 2px 3px lightgrey;
+      width: 500px;
+      margin: auto;
+    }
+    sup{
+      color:red;
+    }
+    .bu1{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,red,darkred)
+    }
+    .bu2{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,blue,darkblue)
+    }
+    
+      
+    </style>
+  </head>
+  <body>
+
+    <div id="bor">
+      
+    </div>
+    <div class="all">
+      <h1 style="color:lightblue;">Inscription d’un stagiaire</h1>
+    <p style="font-family:arial;
+    color:grey;
+    font-size:12px;">renseignez vos information personnelles</p>
+    <form action="Inscription" method="get" accept-charset="utf-8">
+      <table >
+        
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>nom<sup>*</sup></figcaption></strong>
+              <input type="text" name="nom" id="name" placeholder="EX.boukrim" required pattern="[A-Z][a-z]{1,30}"/>
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>prenom<sup>*</sup></figcaption></strong>
+              <input type="text" name="prenom" id="prenom" placeholder="EX.lina" required pattern="[A-Z][a-z]{2,30}" />
+            </figure>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>code stagiare<sup>*</sup></figcaption></strong>
+              <input type="text" name="code" id="code" placeholder="EX.ST2027" requierd pattern="(ST)\d{4}">
+            </figure>
+            </td>
+            <td>
+              <figure>
+              <strong><figcaption>telephone <sup>*</sup></figcaption></strong>
+              <input type="number" name="tel" id="tel" placeholder="EX.0612345678" required pattern="(06|07)\d{8}">
+            </figure>
+            </td>
+        </tr>
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>aderess e-mail<sup>*</sup></figcaption></strong>
+              <input type="email" name="email" id="email" placeholder="EX.lina@mail.com" required>
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>Filière<sup>*</sup></figcaption></strong>
+              <select name="fil" id="fil" required>
+                <option >choisir..</option>
+                <option>Développement digital</option>
+                <option>Infrastructure digital</option>
+                <option>getion</option>
+              </select>
+            </figure>
+          </td>
+        </tr>
+        <tr >
+          <td><button type="submit" class="bu1">S'inscrire</button>
+          <button type="reset" class="bu2">renitialiser</button></td>
+          <td style="
+          position:relative;
+          bottom:-10px;
+          right:-115px;
+          font-size:12px;
+          color:grey;">*Champs obligatoire</td>
+        </tr>
+      </table>
+      
+    </form>
+    </div>
+
+  </body>
+</html>
