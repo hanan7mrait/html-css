@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>passer un comande</title>
+    <style type="text/css" media="all">
+    #bor{
+      border:1px solid;
+      border-radius:10px;
+      height:5px;
+      background-color:#C2410C;
+      width:520px;
+      margin:auto;
+    }
+    .all{
+      border:1px solid;
+      border-radius:10px;
+      padding:10px;
+      box-shadow:1px 4px 2px 3px lightgrey;
+      width:500px;
+      margin:auto;
+    }
+    sup{
+      color:red;
+    }
+    .bu1{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,#C2410C,#FDBA74)
+    }
+    .bu2{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,#9A3412,#FED7AA)
+    }
+    
+      
+    </style>
+  </head>
+  <body>
+
+    <div id="bor">
+      
+    </div>
+    <div class="all">
+      <h1 style="color:#DDA15E;">passer un comande</h1>
+    <p style="font-family:arial;
+    color:grey;
+    font-size:12px;">saisissez les informations du produit et de livrasion</p>
+    <form action="Inscription" method="get" accept-charset="utf-8">
+      <table >
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>Référence produit<sup>*</sup></figcaption></strong>
+              <input type="text" name="produit" id="produit" placeholder="EX.PRD-1234" required pattern="(PRD)[0-9-]\d{4}"/>
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>quantite<sup>*</sup></figcaption></strong>
+              <input type="text" name="quan" id="quan" placeholder="EX.12" required pattern="[1-99]">
+            </figure>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <figure>
+              <strong><figcaption>code postal <sup>*</sup></figcaption></strong>
+              <input type="text" name="code" id="code" placeholder="EX.80000" required pattern="\d{5}">
+            </figure>
+            </td>
+          <td >
+            <figure>
+              <strong><figcaption>ville<sup>*</sup></figcaption></strong>
+              <select name="per" id="per" required>
+                <option value="choisir...">choisir...</option>
+                <option value="agadir"> agadir</option>
+                <option value="essaouira"> essaouira</option>
+                <option value="casablanca">casablanca</option>
+                <option value="marrakech"> marrakech</option>
+              </select>
+            </figure>
+            </td>
+        </tr>
+        <tr >
+          <td >
+            <figure>
+              <strong><figcaption>Adresse de livraison <sup>*</sup>	</figcaption></strong>
+              <textarea name="Adresse" id="Adresse" rows="5" cols="25" placeholder="rue,numero,quartier..."></textarea>
+            </figure>
+          </td>
+        </tr>
+        
+        <tr >
+          <td><button type="submit" class="bu1">comoander</button>
+          <button type="reset" class="bu2">renitialiser</button></td>
+
+          <td style="
+          position:relative;
+          bottom:-10px;
+          right:-115px;
+          font-size:12px;
+          color:grey;">*Champs obligatoire</td>
+        </tr>
+      </table>
+      
+    </form>
+    </div>
+
+  </body>
+</html>
