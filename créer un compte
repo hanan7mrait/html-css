@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>creer un compte</title>
+    <style type="text/css" media="all">
+    #bor{
+      border:1px solid;
+      border-radius:10px;
+      height:5px;
+      background-color:darkviolet;
+      width:520px;
+      margin:auto;
+    }
+    .all{
+      border:1px solid;
+      border-radius:10px;
+      padding:10px;
+      box-shadow:1px 4px 2px 3px lightgrey;
+      width:500px;
+      margin:auto;
+    }
+    sup{
+      color:red;
+    }
+    .bu1{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,yellow,lightyellow)
+    }
+    .bu2{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,lightblue,blue)
+    }
+    
+      
+    </style>
+  </head>
+  <body>
+
+    <div id="bor">
+      
+    </div>
+    <div class="all">
+      <h1 style="color:violet;">creer un compte</h1>
+    <p style="font-family:arial;
+    color:grey;
+    font-size:12px;">choisissez vos identifiants de connexion</p>
+    <form action="Inscription" method="get" accept-charset="utf-8">
+      <table >
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>nom d'utilisateur<sup>*</sup></figcaption></strong>
+              <input type="text" name="nom" id="name" placeholder="EX.lina_27" required pattern="[A-Za-z0-9_]{5,15}"/>
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>aderess e-mail<sup>*</sup></figcaption></strong>
+              <input type="email" name="email" id="email" placeholder="EX.lina@atlas.com" required pattern="+@atlas\.ma">
+            </figure>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <figure>
+              <strong><figcaption>mot de passe <sup>*</sup></figcaption></strong>
+              <input type="text" name="tel" id="tel" placeholder="EX.atlas2027" required pattern="(?=.*[A-Z])(?=.*[0-9])[A-Za-z0-9]{8,16}">
+            </figure>
+            </td>
+          <td>
+            <figure>
+              <strong><figcaption>code d'acces<sup>*</sup></figcaption></strong>
+              <input type="text" name="code" id="code" placeholder="EX.052841" requierd pattern="[0-9]{6}">
+            </figure>
+            </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="chek" id="chek" checked />
+            <label for="chek">J’accepte les conditions d’utilisation</label> 
+          </td>
+        </tr>
+        
+        <tr >
+          <td><button type="submit" class="bu1">creer mon compte</button>
+          <button type="reset" class="bu2">renitialiser</button></td>
+
+          <td style="
+          position:relative;
+          bottom:-10px;
+          right:-115px;
+          font-size:12px;
+          color:grey;">*Champs obligatoire</td>
+        </tr>
+      </table>
+      
+    </form>
+    </div>
+
+  </body>
+</html>
