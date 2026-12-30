@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>reserver un sejour</title>
+    <style type="text/css" media="all">
+    #bor{
+      border:1px solid;
+      border-radius:10px;
+      height:5px;
+      background-color:darkgreen;
+      width:520px;
+      margin:auto;
+    }
+    .all{
+      border:1px solid;
+      border-radius:10px;
+      padding:10px;
+      box-shadow:1px 4px 2px 3px lightgrey;
+      width:500px;
+      margin:auto;
+    }
+    sup{
+      color:red;
+    }
+    .bu1{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,#064E3B,#A7F3D0)
+    }
+    .bu2{
+      border:none;
+      padding:10px;
+      border-radius:13px;
+      background:linear-gradient(to top ,#143D2B,#D8E8DC)
+    }
+    
+      
+    </style>
+  </head>
+  <body>
+
+    <div id="bor">
+      
+    </div>
+    <div class="all">
+      <h1 style="color:green;">reserver un sejour</h1>
+    <p style="font-family:arial;
+    color:grey;
+    font-size:12px;">completz les informations de votre reservation</p>
+    <form action="Inscription" method="get" accept-charset="utf-8">
+      <table >
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>Référence client<sup>*</sup></figcaption></strong>
+              <input type="text" name="nom" id="name" placeholder="EX.CL482" required pattern="(CL)\d{3}"/>
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>Téléphone<sup>*</sup></figcaption></strong>
+              <input type="tel" name="tel" id="tel" placeholder="EX.+212612345678" required pattern="\(+212)[67]\d{8}">
+            </figure>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <figure>
+              <strong><figcaption>Date d’arrivée <sup>*</sup></figcaption></strong>
+              <input type="date" name="date" id="date" required >
+            </figure>
+            </td>
+          <td>
+            <figure>
+              <strong><figcaption>Nombre de personnes<sup>*</sup></figcaption></strong>
+              <select name="per" id="per" required>
+                <option value="choisir...">choisir...</option>
+                <option value="1 personne"> 1 personne</option>
+                <option value="2 personne"> 2 personne</option>
+                <option value="3 personne"> 3 personne</option>
+                <option value="4 personne"> 4 personne</option>
+              </select>
+            </figure>
+            </td>
+        </tr>
+        <tr>
+          <td>
+            <figure>
+              <strong><figcaption>Code promotionnel <sup>*</sup>	</figcaption></strong>
+              <input type="text" name="code" id="code" pattern="(PROMO)\d{2}" placeholder="EX.PROMO25" />
+            </figure>
+          </td>
+          <td>
+            <figure>
+              <strong><figcaption>Type de chambre <sup>*</sup></figcaption></strong>
+              <select name="type" id="type" required>
+                <option value="choisir...">choisir...</option>
+                <option value="simple">simple</option>
+                <option value="double">double</option>
+                <option value="suite">suite</option>
+              </select>
+            </figure>
+          </td>
+        </tr>
+        
+        <tr >
+          <td><button type="submit" class="bu1">reserver</button>
+          <button type="reset" class="bu2">renitialiser</button></td>
+
+          <td style="
+          position:relative;
+          bottom:-10px;
+          right:-115px;
+          font-size:12px;
+          color:grey;">*Champs obligatoire</td>
+        </tr>
+      </table>
+      
+    </form>
+    </div>
+
+  </body>
+</html>
