@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <div class="containeur border border-2 border-light rounded bg-light text-center pt-5 pb-5">
+    <h1>bienvenue sur notre site!</h1>
+    <h4>regardons ce button! wow , cliquon dessus</h4>
+    <p class="par border border-1 bg-primary text-white text-center rounded">apprendre encore plus</p>
+  </div>
+  <div class="bor border border-1 mt-4 mb-4 "></div>
+  <div>
+    <p class="par2 fw-bold ">regardeons quelques images aleatoire <span class="span fw-normal fs-13">depui</span> <a href="https://getbootstrap.com/">https://getbootstrap.com/</a></p>
+  </div>
+  <div class="box d-flex justif-centent-between text-center">
+    <div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae quas fugiat ipsum amet reiciendis minima impedit suscipit, distinctio omnis recusandae!</p>
+      <img src="https://static.vecteezy.com/system/resources/previews/031/734/506/large_2x/portrait-of-a-young-businessman-working-on-computer-at-night-in-office-concentration-entrepreneur-using-pc-technology-office-ai-generated-free-photo.jpg" alt="not found" width="100px" />
+    </div>
+    <div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae quas fugiat ipsum amet reiciendis minima impedit suscipit, distinctio omnis recusandae!</p>
+      <img src="https://static.vecteezy.com/system/resources/previews/031/734/506/large_2x/portrait-of-a-young-businessman-working-on-computer-at-night-in-office-concentration-entrepreneur-using-pc-technology-office-ai-generated-free-photo.jpg" alt="not found" width="100px" />
+    </div>
+    <div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae quas fugiat ipsum amet reiciendis minima impedit suscipit, distinctio omnis recusandae!</p>
+      <img src="https://static.vecteezy.com/system/resources/previews/031/734/506/large_2x/portrait-of-a-young-businessman-working-on-computer-at-night-in-office-concentration-entrepreneur-using-pc-technology-office-ai-generated-free-photo.jpg" alt="not found" width="100px" />
+    </div>
+  </div>
+  <div>
+    <h6 class="mer bg-success opacity-25 mt-4 mb-4 p-2 rounded fs-10 text-center">merci pour votre visite</h6>
+  </div>
+</body>
+</html>
